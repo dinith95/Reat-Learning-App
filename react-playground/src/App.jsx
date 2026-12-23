@@ -2,7 +2,7 @@ import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
-import StateVsPropsLesson from './lessons/03-state-vs-props/StateVsPropsLesson.jsx'
+import RenderingLesson from './lessons/04-rendering/RenderingLesson.jsx'
 import './App.css'
 
 function App() {
@@ -10,7 +10,7 @@ function App() {
 
   return (
     <>
-      <StateVsPropsLesson />
+      <RenderingLesson />
 
       <section id="center">
         <div className="hero">

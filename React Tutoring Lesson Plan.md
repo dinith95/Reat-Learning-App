@@ -17,8 +17,8 @@ Ask for a tip or topic any time ("give me a tip", "next topic", "explain render 
 The vocabulary everything else depends on. Finish these before moving to hooks.
 
 - [x] JSX: what it compiles to, expressions vs statements, fragments
-- [ ] Components: function components, props, children, composition
-- [ ] State vs props: immutability, lifting state up, one-way data flow
+- [x] Components: function components, props, children, composition
+- [x] State vs props: immutability, lifting state up, one-way data flow
 - [ ] Rendering: render cycle, re-renders, reconciliation, the virtual DOM
 - [ ] Keys: why lists need them, what breaks with index keys
 - [ ] Conditional rendering & lists: `&&`, ternaries, `map`
@@ -72,7 +72,7 @@ Status options: Not started · In progress · Done · Needs review
 
 | Phase | Topics | Status | Completed on |
 | --- | --- | --- | --- |
-| 1. Core concepts & keywords | 8 | Not started | |
+| 1. Core concepts & keywords | 8 | In progress | |
 | 2. Hooks in depth | 8 | Not started | |
 | 3. Design patterns | 9 | Not started | |
 | 4. Advanced & ecosystem | 9 | Not started | |
@@ -83,7 +83,7 @@ Newest first.
 
 | Date | Tip / topic | One-line takeaway |
 | --- | --- | --- |
-| 2026-12-23 | State vs props | Props come from the parent, state is owned; only the setter triggers a re-render; replace objects and arrays instead of mutating them; lift shared state to the common parent |
+| 2026-12-23 | State vs props | Props come from the parent, state is owned; only the setter triggers a re-render; replace objects and arrays instead of mutating them, because React compares references; lift shared state to the closest common parent and pass down the value plus a handler |
 | 2026-12-23 | Why React must call components | `<Badge />` gives React a description so it can track the component; `Badge()` gives only output, so hooks, re-renders and boundaries break |
 | 2026-12-23 | Components & props | A component is a function of one props object; capitalization decides function vs HTML tag; children is just a prop |
 | 2026-12-23 | JSX | JSX compiles to function calls, which is why `className`, expression-only `{}`, and the single-root rule exist |
